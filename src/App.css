@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+.container {
+  min-height: 100vh;
+
+  transition: 0.5s;
+
+  color: white;
+
+  padding: 50px 20px;
+
+  text-align: center;
+}
+
+.footer {
+  margin-top: 40px;
+  opacity: 0.7;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+.mood-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.mood-buttons button {
+  width: 70px;
+  height: 70px;
+  border: none;
+  border-radius: 50%;
+  font-size: 2rem;
+  cursor: pointer;
+  background: rgba(255,255,255,0.15);
+
+  transition: 0.3s;
+}
+
+.mood-buttons button:hover {
+  transform: scale(1.1);
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+
+  backdrop-filter: blur(15px);
+
+  padding: 30px;
+
+  border-radius: 20px;
+}
+
+.quote {
+  margin: 20px 0;
+
+  font-style: italic;
+
+  font-size: 1.2rem;
+}
+
+ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+li {
+  margin: 10px 0;
+}
